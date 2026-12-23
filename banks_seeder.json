@@ -1,0 +1,975 @@
+[
+  {
+    "bank_code": "7463",
+    "bank_name": "Amana Bank PLC",
+    "slug": "amana-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "AMNALKLX",
+    "branch_count": 34,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.365, 365 1/1, 365 2/1, 365 3/1, Galle Road, Colombo03.",
+    "website": "https://www.amanabank.lk",
+    "hotline": "+94 11 7 756 756"
+  },
+  {
+    "bank_code": "7010",
+    "bank_name": "Bank of Ceylon",
+    "slug": "bank-of-ceylon",
+    "category": "Licensed commercial banks",
+    "swift_code": "BCEYLKLX",
+    "branch_count": 600,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "27 Th Floor, Boc Nhq Bld, Boc Mawatha, Colombo 01.",
+    "website": "https://www.boc.lk",
+    "hotline": "1975"
+  },
+  {
+    "bank_code": "7700",
+    "bank_name": "Bank of China Limited Colombo",
+    "slug": "bank-of-china",
+    "category": "Licensed commercial banks",
+    "swift_code": "BKCHLKLX",
+    "branch_count": 1,
+    "lankapay_systems": [
+      "CEFTS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.bankofchina.com/lk/",
+    "hotline": "0094-112195566"
+  },
+  {
+    "bank_code": "7481",
+    "bank_name": "Cargills Bank PLC",
+    "slug": "cargills-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "CGRBLKLX",
+    "branch_count": 28,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.cargillsbank.com",
+    "hotline": "011 7 640 640"
+  },
+  {
+    "bank_code": "7047",
+    "bank_name": "Citibank N.A. Sri Lanka",
+    "slug": "citibank",
+    "category": "Licensed commercial banks",
+    "swift_code": "CITILKLX",
+    "branch_count": 4,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.citibank.com/icg/sa/emea/srilanka/",
+    "hotline": "+94 11 2447316-8"
+  },
+  {
+    "bank_code": "7056",
+    "bank_name": "Commercial Bank of Ceylon PLC",
+    "slug": "commercial-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "CCEYLKLX",
+    "branch_count": 282,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.combank.lk",
+    "hotline": "1316"
+  },
+  {
+    "bank_code": "7205",
+    "bank_name": "Deutsche Bank AG Colombo",
+    "slug": "deutsche-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "DEUTLKLX",
+    "branch_count": 3,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.86, Galle Road, Colombo 03.",
+    "website": "https://country.db.com/sri-lanka/",
+    "hotline": "+94 11 2447062"
+  },
+  {
+    "bank_code": "7454",
+    "bank_name": "DFCC Bank PLC",
+    "slug": "dfcc-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "DFCCLKLX",
+    "branch_count": 153,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.73, W.A.D.Ramanayake Mawatha, Colombo 02.",
+    "website": "https://www.dfcc.lk",
+    "hotline": "(+94) 11 2 350000"
+  },
+  {
+    "bank_code": "7074",
+    "bank_name": "Habib Bank Limited Sri Lanka",
+    "slug": "habib-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "HABBLKLC",
+    "branch_count": 9,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.habibbank.com",
+    "hotline": null
+  },
+  {
+    "bank_code": "7083",
+    "bank_name": "Hatton National Bank PLC",
+    "slug": "hnb",
+    "category": "Licensed commercial banks",
+    "swift_code": "HBLILKLX",
+    "branch_count": 258,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.479, T B Jayah Mawatha, Colombo 10 .",
+    "website": "https://www.hnb.lk",
+    "hotline": "0112462462"
+  },
+  {
+    "bank_code": "7108",
+    "bank_name": "Indian Bank Colombo",
+    "slug": "indian-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "IDIBLKLC",
+    "branch_count": 4,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://indianbank.bank.in",
+    "hotline": "+94-11-2447163"
+  },
+  {
+    "bank_code": "7117",
+    "bank_name": "Indian Overseas Bank Colombo",
+    "slug": "indian-overseas-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "IOBALKLC",
+    "branch_count": 3,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.139, Main Street, Colombo 11.",
+    "website": "https://www.iob.in",
+    "hotline": "0115324400"
+  },
+  {
+    "bank_code": "7269",
+    "bank_name": "MCB Bank Limited Sri Lanka",
+    "slug": "mcb-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "MUCBLKLC",
+    "branch_count": 8,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.08, Leyden Bastian Road, Colombo 01.",
+    "website": "https://www.mcb.com.pk",
+    "hotline": "+94 115 222 261"
+  },
+  {
+    "bank_code": "7214",
+    "bank_name": "National Development Bank PLC",
+    "slug": "ndb-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "NDBSLKLX",
+    "branch_count": 117,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.ndbbank.com",
+    "hotline": "+94 11 744 8888"
+  },
+  {
+    "bank_code": "7162",
+    "bank_name": "Nations Trust Bank PLC",
+    "slug": "nations-trust-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "NTBCLKLX",
+    "branch_count": 107,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.nationstrust.com",
+    "hotline": "+94 11 441 4141"
+  },
+  {
+    "bank_code": "7311",
+    "bank_name": "Pan Asia Banking Corporation PLC",
+    "slug": "pan-asia-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "PABSLKLX",
+    "branch_count": 90,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.pabcbank.com",
+    "hotline": "+94 11 4 667 222"
+  },
+  {
+    "bank_code": "7135",
+    "bank_name": "People's Bank",
+    "slug": "peoples-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "PSBKLKLX",
+    "branch_count": 358,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "Sri Chittampalam A Gardiner Mawatha, Colombo 02.",
+    "website": "https://www.peoplesbank.lk",
+    "hotline": "1961"
+  },
+  {
+    "bank_code": "7296",
+    "bank_name": "Public Bank Berhad Colombo",
+    "slug": "public-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "PBBELKLX",
+    "branch_count": 1,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.pbebank.com",
+    "hotline": "+94-11-257 6289"
+  },
+  {
+    "bank_code": "7278",
+    "bank_name": "Sampath Bank PLC",
+    "slug": "sampath-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "BSAMLKLX",
+    "branch_count": 244,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.sampath.lk",
+    "hotline": "1332"
+  },
+  {
+    "bank_code": "7287",
+    "bank_name": "Seylan Bank PLC",
+    "slug": "seylan-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "SEYBLKLX",
+    "branch_count": 180,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.seylan.lk",
+    "hotline": "+94 11 2 008 888"
+  },
+  {
+    "bank_code": "7038",
+    "bank_name": "Standard Chartered Bank Sri Lanka",
+    "slug": "standard-chartered-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "SCBLLKLX",
+    "branch_count": 9,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.37, York Street, Colombo 01.",
+    "website": "https://www.sc.com/lk/",
+    "hotline": "+94 112480000"
+  },
+  {
+    "bank_code": "7144",
+    "bank_name": "State Bank of India Sri Lanka",
+    "slug": "state-bank-of-india",
+    "category": "Licensed commercial banks",
+    "swift_code": "SBINLKLX",
+    "branch_count": 6,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://sbi.co.in",
+    "hotline": "+94-11-4446820"
+  },
+  {
+    "bank_code": "7092",
+    "bank_name": "The Hongkong and Shanghai Banking Corporation Limited Sri Lanka",
+    "slug": "hsbc",
+    "category": "Licensed commercial banks",
+    "swift_code": "HSBCLKLX",
+    "branch_count": 18,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.24, Sri Baron Jayatileke Mawatha, Colombo 01.",
+    "website": "https://www.hsbc.lk",
+    "hotline": "+94 114 472 224"
+  },
+  {
+    "bank_code": "7302",
+    "bank_name": "Union Bank of Colombo PLC",
+    "slug": "union-bank",
+    "category": "Licensed commercial banks",
+    "swift_code": "UBCLLKLC",
+    "branch_count": 58,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": null,
+    "website": "https://www.unionb.com",
+    "hotline": null
+  },
+  {
+    "bank_code": "7737",
+    "bank_name": "HDFC Bank of Sri Lanka",
+    "slug": "hdfc-bank",
+    "category": "Licensed specialised banks",
+    "swift_code": null,
+    "branch_count": 1,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "Sri Chittampalam A Gardiner Mawatha, P.O.Box.2085, Colombo 02.",
+    "website": "https://www.hdfc.lk",
+    "hotline": "0112 356800"
+  },
+  {
+    "bank_code": "7719",
+    "bank_name": "National Savings Bank",
+    "slug": "national-savings-bank",
+    "category": "Licensed specialised banks",
+    "swift_code": "NSBALKLX",
+    "branch_count": 267,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.225, Galle Road, Colombo 03.",
+    "website": "https://www.nsb.lk",
+    "hotline": "011-2379379"
+  },
+  {
+    "bank_code": "7755",
+    "bank_name": "Regional Development Bank (Pradeshiya Sanwardhana Bank)",
+    "slug": "regional-development-bank",
+    "category": "Licensed specialised banks",
+    "swift_code": null,
+    "branch_count": 287,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "12th Floor, Access Tower, Union Place, Colombo 2.",
+    "website": "https://www.rdb.lk",
+    "hotline": "1985"
+  },
+  {
+    "bank_code": "7728",
+    "bank_name": "Sanasa Development Bank PLC",
+    "slug": "sanasa-development-bank",
+    "category": "Licensed specialised banks",
+    "swift_code": null,
+    "branch_count": 95,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": null,
+    "website": "https://www.sdb.lk",
+    "hotline": "011 5411 411"
+  },
+  {
+    "bank_code": "7764",
+    "bank_name": "State Mortgage and Investment Bank",
+    "slug": "state-mortgage-and-investment-bank",
+    "category": "Licensed specialised banks",
+    "swift_code": null,
+    "branch_count": 28,
+    "lankapay_systems": [
+      "SLIPS"
+    ],
+    "head_office": null,
+    "website": "https://www.smib.lk",
+    "hotline": "1922"
+  },
+  {
+    "bank_code": "7575",
+    "bank_name": "Abans Finance PLC",
+    "slug": "abans-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7852",
+    "bank_name": "Alliance Finance Company PLC",
+    "slug": "alliance-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 93,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.84, Ward Place, Colombo07.",
+    "website": "https://www.alliancefinance.lk",
+    "hotline": null
+  },
+  {
+    "bank_code": "7551",
+    "bank_name": "AMW Capital Leasing and Finance PLC",
+    "slug": "amw-capital-leasing-and-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7676",
+    "bank_name": "Asia Asset Finance PLC",
+    "slug": "asia-asset-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7531",
+    "bank_name": "Assetline Finance Limited",
+    "slug": "assetline-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7491",
+    "bank_name": "Associated Motor Finance Company PLC",
+    "slug": "associated-motor-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7667",
+    "bank_name": "CBC Finance PLC",
+    "slug": "cbc-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7825",
+    "bank_name": "Central Finance Company PLC",
+    "slug": "central-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 38,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": null,
+    "website": "https://www.cf.lk",
+    "hotline": "+94 11 203 8028"
+  },
+  {
+    "bank_code": "7746",
+    "bank_name": "Citizens Development Business Finance PLC",
+    "slug": "cdb",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 73,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.18, Sri Sangaraja Mawatha, Colombo 10.",
+    "website": "https://www.cdb.lk",
+    "hotline": "+94 11 7388 388"
+  },
+  {
+    "bank_code": "7870",
+    "bank_name": "Commercial Credit and Finance PLC",
+    "slug": "commercial-credit-and-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7995",
+    "bank_name": "Dialog Finance PLC",
+    "slug": "dialog-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 1,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": null,
+    "website": "https://www.dialogfinance.lk",
+    "hotline": null
+  },
+  {
+    "bank_code": "7940",
+    "bank_name": "Fintrex Finance Limited",
+    "slug": "fintrex-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7904",
+    "bank_name": "HNB Finance PLC",
+    "slug": "hnb-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 81,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No 168, Nawala Road, Nugegoda.",
+    "website": "https://www.hnbfinance.lk",
+    "hotline": "011 202 4848"
+  },
+  {
+    "bank_code": "7987",
+    "bank_name": "Janashakthi Finance PLC",
+    "slug": "janashakthi-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7834",
+    "bank_name": "Kanrich Finance Limited",
+    "slug": "kanrich-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 1,
+    "lankapay_systems": [
+      "SLIPS"
+    ],
+    "head_office": "No.69, Ward Place, Colombo07.",
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7658",
+    "bank_name": "Lanka Credit and Business Finance PLC",
+    "slug": "lcb-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 26,
+    "lankapay_systems": [
+      "SLIPS"
+    ],
+    "head_office": null,
+    "website": "https://www.lcbfinance.lk",
+    "hotline": null
+  },
+  {
+    "bank_code": "7773",
+    "bank_name": "LB Finance PLC",
+    "slug": "lb-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 235,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.275/75, Prof.Stanley Wijesundrara Mawatha, Colombo 07.",
+    "website": "https://www.lbfinance.com",
+    "hotline": "+94 112 200 200"
+  },
+  {
+    "bank_code": "7861",
+    "bank_name": "LOLC Finance PLC",
+    "slug": "lolc-finance",
+    "category": "Licensed finance companies",
+    "swift_code": "LOFCLKLC",
+    "branch_count": 1,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.100/1, Sri Jayawardenepura Mawatha, Rajagiriya.",
+    "website": "https://www.lolcfinance.com",
+    "hotline": "1317"
+  },
+  {
+    "bank_code": "7845",
+    "bank_name": "Mahindra Ideal Finance Limited",
+    "slug": "mahindra-ideal-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7913",
+    "bank_name": "Mercantile Investments and Finance PLC",
+    "slug": "mercantile-investments-and-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 2,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.236, Galle Road, Colombo03.",
+    "website": "https://www.mi.com.lk",
+    "hotline": null
+  },
+  {
+    "bank_code": "7898",
+    "bank_name": "Merchant Bank of Sri Lanka & Finance PLC",
+    "slug": "mbsl",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 52,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": null,
+    "website": "https://www.mbslbank.com",
+    "hotline": null
+  },
+  {
+    "bank_code": "7501",
+    "bank_name": "Nation Lanka Finance PLC",
+    "slug": "nation-lanka-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7922",
+    "bank_name": "People's Leasing & Finance PLC",
+    "slug": "peoples-leasing-and-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 93,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.1161, Maradana Road, Colombo08.",
+    "website": "https://www.plc.lk",
+    "hotline": null
+  },
+  {
+    "bank_code": "7511",
+    "bank_name": "PMF Finance PLC",
+    "slug": "pmf-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7889",
+    "bank_name": "Richard Pieris Finance Limited",
+    "slug": "richard-pieris-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7931",
+    "bank_name": "Sarvodaya Development Finance PLC",
+    "slug": "sarvodaya-development-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7782",
+    "bank_name": "Senkadagala Finance PLC",
+    "slug": "senkadagala-finance",
+    "category": "Licensed finance companies",
+    "swift_code": "SENFLKLX",
+    "branch_count": 1,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.267, Level 02, Galle Road, Colombo 03.",
+    "website": "https://www.senfin.com",
+    "hotline": null
+  },
+  {
+    "bank_code": "7630",
+    "bank_name": "Singer Finance (Lanka) PLC",
+    "slug": "singer-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 69,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No 498, R A De Mel Mawatha, Colombo 03",
+    "website": "https://www.singerfinance.com",
+    "hotline": null
+  },
+  {
+    "bank_code": "7968",
+    "bank_name": "Siyapatha Finance PLC",
+    "slug": "siyapatha-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 69,
+    "lankapay_systems": [
+      "SLIPS"
+    ],
+    "head_office": "No. 534-111, Dudley Senanayaka Mawatha, Colombo 08",
+    "website": "https://www.siyapatha.lk",
+    "hotline": null
+  },
+  {
+    "bank_code": "7521",
+    "bank_name": "SMB Finance PLC",
+    "slug": "smb-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7603",
+    "bank_name": "Softlogic Finance PLC",
+    "slug": "softlogic-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [
+      "CEFTS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7471",
+    "bank_name": "UB Finance PLC",
+    "slug": "ub-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7816",
+    "bank_name": "Vallibel Finance PLC",
+    "slug": "vallibel-finance",
+    "category": "Licensed finance companies",
+    "swift_code": null,
+    "branch_count": 1,
+    "lankapay_systems": [
+      "CEFTS",
+      "SLIPS"
+    ],
+    "head_office": "No.310, Galle Road, Colombo03",
+    "website": "https://www.vallibelfinance.com",
+    "hotline": "(+94) 11 7 480 480"
+  },
+  {
+    "bank_code": "7612",
+    "bank_name": "Co-operative Regional Development Bank Limited",
+    "slug": "co-operative-regional-development-bank",
+    "category": "Co-operative banks",
+    "swift_code": null,
+    "branch_count": 15,
+    "lankapay_systems": [
+      "SLIPS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "7623",
+    "bank_name": "Matale Co-operative Regional Rural Bank Society Limited",
+    "slug": "matale-co-operative-regional-rural-bank",
+    "category": "Co-operative banks",
+    "swift_code": null,
+    "branch_count": 12,
+    "lankapay_systems": [
+      "SLIPS"
+    ],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  },
+  {
+    "bank_code": "8004",
+    "bank_name": "Central Bank of Sri Lanka",
+    "slug": "central-bank-of-sri-lanka",
+    "category": "Central bank",
+    "swift_code": null,
+    "branch_count": 3,
+    "lankapay_systems": [
+      "SLIPS",
+      "CITS"
+    ],
+    "head_office": "No.30, Janadhipathi Mawatha, Colombo 01.",
+    "website": "https://www.cbsl.gov.lk",
+    "hotline": null
+  },
+  {
+    "bank_code": "4649",
+    "bank_name": "Global Payments Asia Pacific Lanka",
+    "slug": "global-payments-asia-pacific-lanka",
+    "category": "Other participants",
+    "swift_code": null,
+    "branch_count": null,
+    "lankapay_systems": [],
+    "head_office": null,
+    "website": null,
+    "hotline": null
+  }
+]
